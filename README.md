@@ -1,36 +1,43 @@
 # Hi there, I'm Svitlana! 👋
 
-Frontend development background with growing interest in Software Testing and Quality Assurance (QA). Familiar with web application structure, Chrome DevTools, Git/GitHub, and basic debugging workflows.
+Frontend development background with a growing interest in Software Testing & QA. Knowledge of web application structure, Chrome DevTools, Git/GitHub, and basic debugging workflows.
 
 ---
 
 ## 📚 I’m currently learning:
-* 🎯 Manual Testing fundamentals & Test Design techniques
-* 🌐 Web application & Cross-browser testing
-* ⚙️ API testing basics (HTTP/HTTPS, REST API)
-* 📝 Bug reporting and professional test documentation
+
+* Manual testing fundamentals & test design techniques
+* Web application & cross-browser testing
+* API testing fundamentals (HTTP/HTTPS, REST APIs)
+* Bug reporting & test documentation
 
 ---
 
 ## 🛠️ Tech Stack & Tools
-* 🧩 HTML5 / CSS3 / SASS
-* 📜 JavaScript basics (ES6+, ES Modules)
-* 🔧 Git & GitHub
-* 🐞 Chrome DevTools
-* 🔗 REST API basics
-* ⚡ Vite / Parcel
-* 💻 VS Code
-* 📋 Trello / task management tools
 
+* HTML5 / CSS3 / SASS
+* JavaScript fundamentals (ES6+, ES Modules)
+* Git / GitHub
+* Chrome DevTools
+* REST API fundamentals
+* Vite / Parcel
+* VS Code
+* Trello & collaboration tools
+  
 ---
 
 ## 🗣️ Languages
-* **Ukrainian** — Native
-* **English** — B2 (Upper-Intermediate)
+
+* Ukrainian — Native
+* English — Upper-Intermediate (B2)
 
 ---
 
 ## 📫 How to reach me:
-* 💬 [Telegram](https://t.me/sv_boichuk)
-* 👔 [LinkedIn](https://www.linkedin.com/in/svitlanaboichuk/)
+
+* [Telegram](https://t.me/sv_boichuk)
+* [LinkedIn](https://www.linkedin.com/in/svitlanaboichuk/)
+
+
+
 
